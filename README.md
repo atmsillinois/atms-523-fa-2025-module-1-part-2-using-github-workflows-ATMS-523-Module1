@@ -1,7 +1,12 @@
-# Create a README.md
+#  ReadMe for Assignment 1 Question 2
 
-If you need help with `Markdown`, check out [The Markdown Cheatsheet](https://www.markdownguide.org/cheat-sheet/)!
 
-What should a good README.md look like? Check out these [guidelines](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes).
+## This repository covers step 2 of Module 1 Assignment. 
 
-Did you add an open source software license?
+In this repo, I created a python file that calculates the number of finishers in a race. 
+
+Input: number of starters, number of finishers
+Output: Percent of the race that DNF'd (Did Not Finish).
+
+Inspired by UTMB last weekend, where over a third of racers didn't finish!
+
